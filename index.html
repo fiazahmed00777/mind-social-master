@@ -5,8 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
-<title>Fiaz Ahmed — 100% Free Tools</title>
-<meta name="description" content="Fiaz Ahmed — 100% free tools in one place: office tools, templates, PDF tools, a Social Media Hub to post, share and upload, editing and more." />
+<title>Fiaz Ahmed — Free Online Tools, Office Templates &amp; Guides</title>
+<meta name="description" content="Fiaz Ahmed brings 87 free online tools and 18 template types in one place — office tools, templates, PDF tools, a Social Media Hub, editing tools, built-in generators and practical guides for invoices, CVs, leave applications and daily office work." />
+<meta name="robots" content="index, follow" />
+<meta name="author" content="Fiaz Ahmed" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Fiaz Ahmed — 100% Free Tools" />
+<meta property="og:title" content="Fiaz Ahmed — Free Online Tools, Office Templates &amp; Guides" />
+<meta property="og:description" content="Free office tools, templates, PDF tools, social media and editing tools, built-in generators and practical step-by-step guides — all in one place, no payment needed." />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Fiaz Ahmed — Free Online Tools, Office Templates &amp; Guides" />
+<meta name="twitter:description" content="Free office tools, templates, PDF tools, social media and editing tools, built-in generators and practical step-by-step guides — all in one place." />
+<!--
+  GOOGLE ADSENSE SETUP (for the site owner, after AdSense approves the site):
+  1. Paste the AdSense verification / Auto ads code from your AdSense account
+     in the head of this page, just above this comment. It is a script tag
+     loading pagead2.googlesyndication.com with your ca-pub-XXXXXXXXXXXXXXXX ID.
+  2. Create an ads.txt file at the ROOT of your own domain containing:
+     google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+     (replace XXXXXXXXXXXXXXXX with your own publisher ID).
+  3. In AdSense, turn on the Privacy & messaging consent message for EEA/UK visitors.
+-->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Fiaz Ahmed — 100% Free Tools","author":{"@type":"Person","name":"Fiaz Ahmed"},"description":"Free online tools, office templates, PDF tools, a Social Media Hub, built-in work generators and practical guides for everyday office work.","inLanguage":"en"}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Noto+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -445,6 +467,65 @@
     .sidebar .chip{justify-content:center;text-align:center}
     .sidebar .chip:first-child{grid-column:1/-1}
   }
+
+  /* ===== GUIDES / ABOUT / LEGAL / CONTACT ===== */
+  .info-section{margin:44px auto 6px;scroll-margin-top:calc(var(--nav-h) + 88px)}
+  .info-head{padding:0 4px;margin-bottom:16px}
+  .info-head h2{font-size:26px;display:flex;align-items:center;gap:10px}
+  .info-head p{margin:6px 0 0;color:var(--muted);font-size:15px;max-width:820px;line-height:1.65}
+  .guides-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+  @media(max-width:900px){.guides-grid{grid-template-columns:1fr}}
+  .guide-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);scroll-margin-top:calc(var(--nav-h) + 88px)}
+  .guide-card h3{font-size:19px;line-height:1.3}
+  .guide-meta{font-size:12.5px;color:var(--muted);margin:6px 0 12px}
+  .prose p{margin:0 0 12px;font-size:14.8px;line-height:1.72;color:var(--text)}
+  .prose p:last-child{margin-bottom:0}
+  .prose ul,.prose ol{margin:0 0 12px;padding-left:21px;font-size:14.8px;line-height:1.68}
+  .prose li{margin:4px 0}
+  .prose h3{font-size:17px;margin:20px 0 8px}
+  .prose h3:first-child{margin-top:0}
+  .prose a{color:var(--accent-dark);font-weight:600;overflow-wrap:anywhere}
+  @media (prefers-color-scheme: dark){.prose a{color:#5eead4}}
+  .guide-link{display:inline-flex;align-items:center;gap:7px;margin-top:14px;font-weight:700;font-size:14px;color:var(--accent-dark);text-decoration:none}
+  @media (prefers-color-scheme: dark){.guide-link{color:#5eead4}}
+  .guide-link:hover{text-decoration:underline}
+  .info-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+  .info-card.narrow{max-width:920px}
+  .about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:16px;align-items:start}
+  @media(max-width:900px){.about-grid{grid-template-columns:1fr}}
+  .about-points{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+  .about-points li{background:var(--surface2);border-radius:12px;padding:13px 15px;font-size:14.5px;line-height:1.6}
+  .about-points b{font-family:Manrope,sans-serif;display:block;font-size:15px;margin-bottom:2px}
+  .faq-list{display:flex;flex-direction:column;gap:10px;max-width:920px}
+  .faq-item{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:4px 18px;box-shadow:var(--shadow)}
+  .faq-item summary{cursor:pointer;font-family:Manrope,sans-serif;font-weight:700;font-size:15.5px;padding:13px 0;line-height:1.45}
+  .faq-item p{margin:0 0 15px;font-size:14.8px;line-height:1.7;color:var(--muted)}
+  .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:16px;align-items:start}
+  @media(max-width:900px){.contact-grid{grid-template-columns:1fr}}
+  .contact-form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:640px){.contact-form{grid-template-columns:1fr}}
+  .contact-field.full{grid-column:1/-1}
+  .contact-field label{font-size:13px;font-weight:700;display:block;margin-bottom:5px}
+  .contact-field input,.contact-field select,.contact-field textarea{width:100%;border:1.5px solid var(--line);border-radius:11px;background:var(--bg);color:var(--text);padding:11px 12px;font-size:16px;font-family:inherit;outline:none;min-height:48px}
+  .contact-field textarea{min-height:130px;resize:vertical;line-height:1.55}
+  .contact-field input:focus,.contact-field select:focus,.contact-field textarea:focus{border-color:var(--accent)}
+  .contact-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+  .contact-actions button{flex:1 1 42%;border-radius:11px;padding:12px 10px;font-weight:800;font-family:Manrope,sans-serif;font-size:14.5px;cursor:pointer;min-height:50px}
+  .contact-status{display:none;margin-top:12px;background:var(--freeoffice-bg);color:var(--accent-dark);border-radius:11px;padding:11px 13px;font-size:14px;line-height:1.55}
+  @media (prefers-color-scheme: dark){.contact-status{color:#4ade80}}
+  .contact-status.show{display:block}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:22px;text-align:left}
+  @media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:540px){.footer-grid{grid-template-columns:1fr;text-align:center}}
+  .footer-grid h3{font-size:14px;margin-bottom:9px;color:var(--text)}
+  .footer-grid ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}
+  .footer-grid a{color:var(--muted);text-decoration:none;font-size:14px;display:inline-block;padding:3px 0}
+  .footer-grid a:hover{color:var(--text);text-decoration:underline}
+  .footer-bottom{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;line-height:1.65}
+  @media(max-width:1023px){.info-head h2{font-size:22px}.guide-card,.info-card{padding:20px 18px}}
+  .hero-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+  .hero-links a{display:inline-flex;align-items:center;min-height:44px;padding:9px 16px;border-radius:999px;border:1.5px solid rgba(255,255,255,.35);color:#fff;text-decoration:none;font-weight:700;font-size:14px}
+  .hero-links a:hover{background:rgba(255,255,255,.12)}
 </style>
 </head>
 <body id="top">
@@ -458,9 +539,10 @@
     <div class="nav-links">
       <a href="#top">Home</a>
       <a href="#mainContent">All Tools</a>
-      <a href="#socialHub">Social Hub</a>
       <a href="#generators">Create Work</a>
-      <a href="#howBox">How to Use</a>
+      <a href="#guides">Guides</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
     </div>
     <div class="nav-right">
       <span class="nav-free">✓ 100% Free</span>
@@ -482,6 +564,12 @@
       <div class="stat"><b id="statCategories">10</b><span>Categories</span></div>
       <div class="stat"><b>100%</b><span>Free — no payment needed</span></div>
     </div>
+    <nav class="hero-links" aria-label="Website information">
+      <a href="#guides">Guides &amp; Articles</a>
+      <a href="#about">About Us</a>
+      <a href="#privacy">Privacy Policy</a>
+      <a href="#contact">Contact Us</a>
+    </nav>
   </div>
 </header>
 
@@ -511,6 +599,10 @@
       <button type="button" data-jump-filter="pdf">▤&nbsp; PDF tools</button>
       <button type="button" data-jump-filter="builtin">⚙&nbsp; Use Here tools</button>
       <a href="#howBox">?&nbsp; How to use this page</a>
+      <a href="#guides">☰&nbsp; Guides &amp; articles</a>
+      <a href="#about">ⓘ&nbsp; About this website</a>
+      <a href="#privacy">⚿&nbsp; Privacy Policy</a>
+      <a href="#contact">✉&nbsp; Contact us</a>
     </nav>
     <button class="side-assistant" id="sideAssistant" type="button">Assistant — Ask for Help</button>
   </aside>
@@ -1493,9 +1585,285 @@
 
 </main>
 
+<!-- GUIDES & ARTICLES: original step-by-step help written for this website -->
+<section class="wrap info-section" id="guides" aria-labelledby="guidesHeading">
+  <div class="info-head">
+    <h2 id="guidesHeading"><span class="cat-icon" style="background:var(--template-bg)">☰</span> Guides &amp; Articles</h2>
+    <p>Short, practical guides written for the daily work this website is built for — invoices, CVs, leave applications, attendance, salary slips and PDF files. Each guide explains the job in plain words and points to the free tool or generator on this page that does it.</p>
+  </div>
+  <div class="guides-grid">
+
+    <article class="guide-card prose" id="guide-invoice">
+      <h3>How to Make a Professional Invoice for Free</h3>
+      <p class="guide-meta">By Fiaz Ahmed · Last updated 13 December 2026 · 3 minute read</p>
+      <p>An invoice is simply a clear written bill: it tells your customer what work was done, what it costs, and how to pay. A neat invoice gets paid faster than a handwritten note because the customer can forward it to their accounts department without asking questions. You do not need paid software to make one — a free generator or a spreadsheet is enough for most small businesses, freelancers and contractors.</p>
+      <p>Every good invoice contains the same basic parts:</p>
+      <ul>
+        <li><b>Your name or business name</b>, phone number and city, so the customer knows who is billing them.</li>
+        <li><b>The customer’s name</b> and, if it is a company, the department or person who ordered the work.</li>
+        <li><b>An invoice number and date.</b> Number your invoices in order (INV-001, INV-002…) so you can find any bill later and prove which ones are still unpaid.</li>
+        <li><b>One line per item or service</b>, with quantity and rate — for example “Hydro jetting, 2 hours × 5,000”. Vague lines like “work charges” cause disputes; specific lines prevent them.</li>
+        <li><b>The total, clearly shown</b>, plus any advance already received and the balance still due.</li>
+        <li><b>Payment instructions</b> — bank account, mobile wallet, or cash on delivery — and the date payment is expected.</li>
+      </ul>
+      <p>Two habits make invoicing painless. First, send the invoice the same day the work finishes, while the job is fresh in the customer’s mind. Second, keep a copy of every invoice you send, even a photo of it, in one folder. When a customer says “we already paid”, your numbered copy settles the matter in seconds.</p>
+      <p>On this page, the free Invoice Generator fills in all of these parts for you: type your details and items, and it produces a finished invoice you can copy, download or print.</p>
+      <a class="guide-link" href="#generators">Make an invoice with the free generator →</a>
+    </article>
+
+    <article class="guide-card prose" id="guide-cv">
+      <h3>How to Write a CV That Gets You an Interview</h3>
+      <p class="guide-meta">By Fiaz Ahmed · Last updated 13 December 2026 · 3 minute read</p>
+      <p>A CV (also called a resume) has one job: to convince an employer to call you for an interview. The person reading it may have fifty CVs on the desk, so yours must be easy to scan in under a minute. Fancy colours and long paragraphs work against you; clear headings, honest facts and numbers work for you.</p>
+      <p>Start with your full name, the job title you are applying for, your mobile number, email and city. Then write a summary of two or three lines: your trade, your years of experience, and your strongest skill. For example: “Hydro jetting supervisor with 5 years of experience in plant cleaning, high-pressure water jetting and team safety.” That one sentence tells the employer more than a page of general claims.</p>
+      <p>Under <b>Experience</b>, list your most recent job first. For each job give the company, your role, the dates, and two or three short points about what you actually did — ideally with results, such as “led a team of 6 workers” or “completed shutdown cleaning ahead of schedule”. Under <b>Skills</b>, name the machines, tools, software and languages you genuinely know. Add <b>Education</b> and any certificates or licences, with the year.</p>
+      <ul>
+        <li>Keep it to one or two pages. Longer is not better.</li>
+        <li>Check spelling of your name, phone number and email twice — a wrong digit means the call never reaches you.</li>
+        <li>Never invent experience or certificates. Employers check, and one false line can cost you the job.</li>
+        <li>Adjust the summary slightly for each job so it matches what that employer asked for.</li>
+      </ul>
+      <p>The free CV Generator on this page arranges all of this into a clean format — you only fill in your details.</p>
+      <a class="guide-link" href="#generators">Build your CV with the free generator →</a>
+    </article>
+
+    <article class="guide-card prose" id="guide-leave">
+      <h3>How to Write a Leave Application Your Boss Will Approve</h3>
+      <p class="guide-meta">By Fiaz Ahmed · Last updated 13 December 2026 · 2 minute read</p>
+      <p>A leave application is a short, polite request for time off. Managers approve leave quickly when the request is clear, honest and gives them time to arrange cover for your work. Most rejections happen not because leave is impossible, but because the application is vague, late, or missing the dates.</p>
+      <p>A complete application has five parts. First, address it to the right person — your supervisor or manager, by name if you know it. Second, state the exact dates: “from 20 December to 24 December, five days” is far better than “a few days next week”. Third, give the reason briefly and honestly — family function, medical appointment, personal work. You do not need to share private details; one line is enough. Fourth, mention how your work will be covered: who will handle your duties, or confirm that your pending tasks will be finished before you go. This single line reassures your manager more than anything else. Finally, end politely, with your name, employee ID if you have one, department and phone number.</p>
+      <p>Timing matters too. For planned leave, apply at least a few days ahead — earlier during busy periods or shutdowns. For emergencies such as illness, inform your supervisor by phone as soon as possible, then submit the written application when you return, attaching a medical certificate if your company requires one.</p>
+      <p>Keep a copy of every approved application. If there is ever a question about your attendance or salary deduction, the approved copy is your proof.</p>
+      <a class="guide-link" href="#generators">Write a leave application with the free generator →</a>
+    </article>
+
+    <article class="guide-card prose" id="guide-attendance">
+      <h3>Attendance Sheets: How to Track Worker Attendance Without Mistakes</h3>
+      <p class="guide-meta">By Fiaz Ahmed · Last updated 13 December 2026 · 3 minute read</p>
+      <p>Attendance records decide salaries, overtime and leave balances, so a small marking mistake can cost a worker a day’s pay or cost the company money it does not owe. Whether you supervise five workers or fifty, a simple, consistent attendance sheet prevents almost every dispute.</p>
+      <p>A good monthly sheet has one row per worker and one column per day, with a clear code for each mark: <b>P</b> for present, <b>A</b> for absent, <b>L</b> for approved leave, <b>H</b> for half day, and <b>OT</b> hours written separately for overtime. Write the code key at the top of the sheet so anyone — including a new supervisor — reads it the same way. At the end of each row, total the present days, absent days and overtime hours; those three totals are what payroll actually needs.</p>
+      <ul>
+        <li><b>Mark attendance at the same time every day</b>, ideally at shift start, not from memory at the end of the week.</li>
+        <li><b>Never leave a box blank.</b> A blank box becomes an argument at month-end; every day should have a mark.</li>
+        <li><b>Record leave only when approved.</b> If leave is requested but not yet approved, mark it differently until the decision comes.</li>
+        <li><b>Check the sheet weekly</b> with the workers themselves. Mistakes caught in the same week are easy to fix; mistakes found after salary is paid are not.</li>
+        <li><b>Keep old sheets</b> for at least a year. Attendance history settles questions about increments, bonuses and end-of-service benefits.</li>
+      </ul>
+      <p>The free Attendance Sheet generator on this page creates a ready monthly sheet with these codes and totals, and downloads it as a CSV file you can open in Excel or Google Sheets.</p>
+      <a class="guide-link" href="#generators">Create an attendance sheet for free →</a>
+    </article>
+
+    <article class="guide-card prose" id="guide-pdf">
+      <h3>PDF Tools Explained: Merge, Split, Compress and Convert Safely</h3>
+      <p class="guide-meta">By Fiaz Ahmed · Last updated 13 December 2026 · 3 minute read</p>
+      <p>PDF is the format offices trust for documents that must look the same on every phone and computer — contracts, invoices, certificates and reports. Sooner or later everyone needs to change a PDF in one of four ways, and each job has a free tool on this page.</p>
+      <p><b>Merging</b> joins several PDFs into one file — for example, combining your CV, certificates and ID copy into a single application file. <b>Splitting</b> does the opposite: it extracts only the pages you need, such as one page from a long report. <b>Compressing</b> shrinks a PDF that is too large to email or upload to a job portal; most of the size is usually photos, so compression reduces image quality slightly while keeping text sharp. <b>Converting</b> turns a PDF into Word, Excel or PowerPoint when you need to edit its contents, or turns those files back into PDF for sharing.</p>
+      <p>Because these tools work online, treat your files with care:</p>
+      <ul>
+        <li>Use well-known tools (the ones listed here open official websites) and avoid random sites that ask you to install software.</li>
+        <li>Think before uploading sensitive documents — passports, bank statements, signed contracts. For very private files, prefer offline software on your own computer.</li>
+        <li>After downloading the result, open it and check every page before sending it on. Conversions can shift tables and fonts.</li>
+        <li>Keep your original file. Always work on a copy, so a bad conversion never destroys the only version.</li>
+      </ul>
+      <a class="guide-link" href="#mainContent">Open the free PDF tools →</a>
+    </article>
+
+    <article class="guide-card prose" id="guide-salary">
+      <h3>Understanding Your Salary Slip: Gross Pay, Deductions and Net Pay</h3>
+      <p class="guide-meta">By Fiaz Ahmed · Last updated 13 December 2026 · 3 minute read</p>
+      <p>A salary slip (pay slip) is the monthly record of what you earned and what was deducted. Many workers only look at the final amount, but reading the whole slip protects you: it is the document banks ask for with loan applications, and it is your proof if pay is ever disputed.</p>
+      <p>The slip is built from three blocks. <b>Earnings</b> list everything added: basic salary, house rent or accommodation allowance, transport allowance, food allowance, overtime and any bonus. The total of this block is your <b>gross pay</b>. <b>Deductions</b> list everything subtracted: absent days, late-arrival deductions, advance salary recovery, loans, and any tax or social insurance contribution your country requires. What remains after deductions is your <b>net pay</b> — the amount that should reach your hand or bank account.</p>
+      <ul>
+        <li>Check the <b>days worked</b> against your own attendance record, especially overtime hours.</li>
+        <li>Check that any <b>advance</b> deducted matches what you actually took, and that it stops once repaid.</li>
+        <li>If a deduction is unclear, ask the accounts office politely in the same month — corrections are easiest before the next payroll.</li>
+        <li>Keep every slip, ideally photographed and stored in cloud storage. A year of slips proves your income history.</li>
+      </ul>
+      <p>Supervisors and small business owners can prepare clear slips with the free Salary Slip generator on this page — earnings, deductions and net pay are calculated for you.</p>
+      <a class="guide-link" href="#generators">Make a salary slip with the free generator →</a>
+    </article>
+
+    <article class="guide-card prose" id="guide-daily-report">
+      <h3>How to Write a Daily Work Report in Five Minutes</h3>
+      <p class="guide-meta">By Fiaz Ahmed · Last updated 13 December 2026 · 2 minute read</p>
+      <p>Supervisors in plants, construction and maintenance live by the daily report. It tells management what was done, what is pending, and what problems need attention — and months later, it is the record that proves when work happened. A good report is short, factual and written the same day, while details are fresh.</p>
+      <p>Use the same structure every day so readers find information fast: date and shift; site or area; number of workers present; work completed, in short bullet points with quantities where possible (“cleaned 3 heat exchangers”, “jetted 120 metres of drain line”); work in progress and expected finish; problems faced, such as equipment breakdown, material shortage or permit delay; and safety notes — toolbox talk held, any incident or near miss, or “no incidents” if the day was clean.</p>
+      <p>Write facts, not opinions: “pump P-101 stopped at 14:30, maintenance informed” helps management act; “work was difficult today” does not. If photos are allowed on your site, attach one or two showing completed work. Send the report before the shift ends, and keep your own copies — a complete set of daily reports is strong evidence of your experience when you apply for your next job.</p>
+      <a class="guide-link" href="#generators">Write a daily report with the free generator →</a>
+    </article>
+
+    <article class="guide-card prose" id="guide-free-office">
+      <h3>No MS Office? How to Do All Your Office Work Free in the Browser</h3>
+      <p class="guide-meta">By Fiaz Ahmed · Last updated 13 December 2026 · 3 minute read</p>
+      <p>Many workers receive Word, Excel and PowerPoint files but have no Microsoft Office installed — and buying it is not always possible. The good news is that modern browser-based office tools open, edit and save these same file formats for free, with nothing to install. All you need is an internet connection and a free account.</p>
+      <p><b>Google Docs, Sheets and Slides</b> are the most widely used: they open .docx, .xlsx and .pptx files, save automatically as you type, and let several people edit one file together. <b>Microsoft’s own free Office for the web</b> runs Word, Excel and PowerPoint in the browser with a free Microsoft account, which is handy when a file must keep its exact original formatting. <b>Zoho Writer, Sheet and Show</b> and <b>ONLYOFFICE</b> are solid alternatives with interfaces close to desktop Office. For quick one-off jobs, the built-in tools and generators on this page — word counter, percentage calculator, invoice and letter makers — need no account at all.</p>
+      <ul>
+        <li>Keep important files in cloud storage (Google Drive or OneDrive) so a lost phone never means lost work.</li>
+        <li>When sending a finished document to an office, export it as PDF so the layout cannot shift.</li>
+        <li>When you must return an editable file, download it in the original format (.docx or .xlsx) and check it opens correctly.</li>
+        <li>Ignore optional paid upgrade banners — the free versions cover normal daily office work completely.</li>
+      </ul>
+      <a class="guide-link" href="#mainContent">Browse the free online office tools →</a>
+    </article>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="wrap info-section" id="about" aria-labelledby="aboutHeading">
+  <div class="info-head">
+    <h2 id="aboutHeading"><span class="cat-icon" style="background:var(--google-bg)">ⓘ</span> About This Website</h2>
+  </div>
+  <div class="about-grid">
+    <div class="info-card prose">
+      <p><b>Fiaz Ahmed — 100% Free Tools</b> is a free collection of everyday online tools, office templates, built-in work generators and practical guides, gathered in one place so that anyone — especially workers, supervisors, students and small business owners — can finish daily tasks without paying for software.</p>
+      <p>The website was created by <b>Fiaz Ahmed</b>, who works in industrial services and saw how often daily work slows down for small reasons: a leave application to write, an invoice to prepare, a PDF to merge, a salary slip to check, or a document to edit on a computer without MS Office. Each of those jobs has a free solution online, but finding the right one takes time and often leads to sites that demand payment. This page removes that search: the tools are organised by category, every card explains in plain words what the tool does, and an in-page Assistant can point you to the right tool — or create the letter, invoice, CV, attendance sheet, salary slip or daily report for you directly.</p>
+      <p>Alongside the tools, the <a href="#guides">Guides &amp; Articles</a> section publishes original step-by-step help written for this website, covering invoices, CVs, leave applications, attendance records, PDF files, salary slips, daily reports and free browser-based office work.</p>
+      <p>Our promise is simple: <b>every tool listed here can be used free for basic work — no payment needed, not even one rupee.</b> Some external websites show optional paid upgrades; you can ignore them. If a tool ever stops being free or a link breaks, tell us through the <a href="#contact">Contact</a> section and we will fix or replace it.</p>
+    </div>
+    <ul class="about-points">
+      <li><b>87 free tools &amp; 18 template types</b>Music, Google and Microsoft apps, free online office, social media, design, PDF and editing tools — organised so any worker can find one in seconds.</li>
+      <li><b>Work created right here</b>Invoices, leave applications, CVs, attendance sheets, salary slips and daily reports are generated on this page. Nothing you type is saved or sent anywhere.</li>
+      <li><b>Original guides</b>Plain-language articles that explain the job first, then show the free tool that does it.</li>
+      <li><b>Made to share</b>Send this page to family, friends and co-workers. No sign-up is needed to use it.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="wrap info-section" id="faq" aria-labelledby="faqHeading">
+  <div class="info-head">
+    <h2 id="faqHeading"><span class="cat-icon" style="background:var(--freeoffice-bg)">?</span> Frequently Asked Questions</h2>
+  </div>
+  <div class="faq-list">
+    <details class="faq-item"><summary>Are all the tools on this website really free?</summary><p>Yes. Every tool listed here can be used free for normal daily work, and the built-in generators and small tools on this page are completely free with no sign-up. Some external websites offer optional paid upgrades for extra features — you can ignore those; the basic work does not require payment.</p></details>
+    <details class="faq-item"><summary>Do I need to create an account on this website?</summary><p>No. This website has no sign-up and no login. Some external tools (for example Gmail or Canva) ask you to sign in with your own free account on their official website — that account belongs to you and is separate from this page.</p></details>
+    <details class="faq-item"><summary>Is my information saved when I use the generators?</summary><p>No. The invoice, CV, leave application, attendance, salary slip and daily report generators work entirely in your browser. What you type stays on your device, is not stored by this website, and disappears when you close or refresh the page — so copy or download your finished work before leaving.</p></details>
+    <details class="faq-item"><summary>Can I edit Word, Excel and PowerPoint files without MS Office?</summary><p>Yes. The Free Online Office category lists browser-based tools such as Google Docs, Sheets and Slides and Microsoft’s free Office for the web. They open and save Word, Excel and PowerPoint formats with nothing to install.</p></details>
+    <details class="faq-item"><summary>Why does the Location Detector ask for permission?</summary><p>Your browser only shares your location after you tap the button and allow permission. The coordinates are shown on your screen and checked with the free OpenStreetMap lookup to display your area name. This website does not store your location.</p></details>
+    <details class="faq-item"><summary>Can I share this website with my workers and friends?</summary><p>Yes, please do. The page is made to be shared, works on mobile and computer, and needs no account — anyone you send it to can start using the tools immediately.</p></details>
+  </div>
+</section>
+
+<!-- PRIVACY POLICY -->
+<section class="wrap info-section" id="privacy" aria-labelledby="privacyHeading">
+  <div class="info-head">
+    <h2 id="privacyHeading"><span class="cat-icon" style="background:var(--builtin-bg)">⚿</span> Privacy Policy</h2>
+    <p>Last updated: 13 December 2026. This policy explains what information this website does and does not collect, in plain language.</p>
+  </div>
+  <div class="info-card narrow prose">
+    <h3>Information we collect</h3>
+    <p>This website does not require an account and does not ask for your name, email address or phone number to use its tools. We do not operate a database of visitors, and we do not sell personal information to anyone.</p>
+    <h3>Tools that run on this page</h3>
+    <p>The work generators (invoice, leave application, CV, attendance sheet, salary slip, daily report), the word counter, case converter, calculators, unit converter, Assistant and Social Media Hub all run in your own browser. Text you type and files you pick for preview stay on your device; they are not uploaded to, or stored by, this website. Closing or refreshing the page clears them.</p>
+    <h3>Location Detector</h3>
+    <p>The Location Detector only works after you tap its button and grant your browser’s location permission. Your coordinates are displayed on your screen and sent to the free OpenStreetMap (Nominatim) lookup service solely to show the name of your area. This website does not record or store your location. You can withdraw location permission at any time in your browser settings.</p>
+    <h3>Cookies and advertising</h3>
+    <p>This website itself does not set tracking cookies. To keep the tools free, this website may display advertising served by Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on a user’s prior visits to this and other websites. Google’s use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and/or other sites on the internet. You may opt out of personalised advertising by visiting <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google Ads Settings</a>, and you can opt out of some third-party vendors’ use of cookies for personalised advertising at <a href="https://www.aboutads.info" target="_blank" rel="noopener">aboutads.info</a>. Where required by law (for example in the EEA and UK), a consent message will ask for your choice before personalised ads are shown.</p>
+    <h3>External websites</h3>
+    <p>Most tool cards link to official third-party websites (such as Google, Microsoft, Canva and social media platforms). When you open one, that website’s own privacy policy applies, including any account you sign in with there. We recommend reading the privacy policy of any service you use, especially before uploading personal documents.</p>
+    <h3>Children’s privacy</h3>
+    <p>This website is intended for general audiences and does not knowingly collect personal information from children. If you believe a child has provided personal information through this site, please contact us so we can remove it.</p>
+    <h3>Changes to this policy</h3>
+    <p>If this policy changes — for example when advertising is enabled — the updated version will be published on this page with a new “last updated” date.</p>
+    <h3>Contact</h3>
+    <p>Questions about this Privacy Policy can be sent through the <a href="#contact">Contact</a> section below.</p>
+  </div>
+</section>
+
+<!-- TERMS & DISCLAIMER -->
+<section class="wrap info-section" id="terms" aria-labelledby="termsHeading">
+  <div class="info-head">
+    <h2 id="termsHeading"><span class="cat-icon" style="background:var(--office-bg)">§</span> Terms of Use &amp; Disclaimer</h2>
+    <p>Last updated: 13 December 2026.</p>
+  </div>
+  <div class="info-card narrow prose">
+    <h3>Using this website</h3>
+    <p>By using this website you agree to these terms. The tools, generators and guides are provided free of charge for personal and everyday work use. You are responsible for checking documents you create here — such as invoices, CVs, applications and salary slips — before sending them, and for keeping your own copies.</p>
+    <h3>External tools and trademarks</h3>
+    <p>Tool names, logos and trademarks mentioned on this page belong to their respective owners. This website is an independent directory and guide; it is not affiliated with, sponsored by, or endorsed by Google, Microsoft, Meta, Canva or any other company whose tools are listed. Links open the official websites of those services, where their own terms apply.</p>
+    <h3>Free services may change</h3>
+    <p>We list tools because they offer a genuinely free way to do basic work at the time of listing. External services can change their free plans, features or prices at any time without notice to us. If a tool stops being free, we will update or remove its listing when we become aware of it.</p>
+    <h3>Disclaimer</h3>
+    <p>The guides and generated documents on this website are general information and starting templates, not legal, financial or professional advice. Salary, tax, leave and employment rules differ by company and country — always confirm important documents with your employer or a qualified professional. The website is provided “as is”, without warranties of any kind, and we are not liable for losses arising from the use of external tools or from documents created with the generators.</p>
+    <h3>Copyright</h3>
+    <p>The original guides, text and layout of this website belong to Fiaz Ahmed. You may share links to this page freely; please do not copy the articles wholesale onto other websites.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="wrap info-section" id="contact" aria-labelledby="contactHeading">
+  <div class="info-head">
+    <h2 id="contactHeading"><span class="cat-icon" style="background:var(--social-bg)">✉</span> Contact Us</h2>
+    <p>Found a broken link, a tool that stopped being free, or have a suggestion for a new tool or guide? Write your message below, then copy it and send it to us through any channel where you received this website’s link. We read every message and fix reported problems as quickly as we can.</p>
+  </div>
+  <div class="contact-grid">
+    <ul class="about-points">
+      <li><b>Report a problem</b>Tell us the tool name and what went wrong — a broken link, a login problem, or a tool that now asks for payment.</li>
+      <li><b>Suggest a tool or guide</b>If a free tool helps your daily work, or a topic needs a simple guide, suggest it and we will consider adding it.</li>
+      <li><b>Privacy questions</b>Questions about the Privacy Policy or Terms of Use are welcome through the same form.</li>
+    </ul>
+    <div class="info-card">
+      <form class="contact-form" id="contactForm" autocomplete="off">
+        <div class="contact-field"><label for="contactName">Your name</label><input id="contactName" type="text" placeholder="e.g. Ahmed Khan"></div>
+        <div class="contact-field"><label for="contactTopic">Topic</label>
+          <select id="contactTopic">
+            <option>Broken link or tool problem</option>
+            <option>Suggest a free tool</option>
+            <option>Suggest a guide topic</option>
+            <option>Privacy or terms question</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="contact-field full"><label for="contactMessage">Your message</label><textarea id="contactMessage" placeholder="Write your message here…"></textarea></div>
+      </form>
+      <div class="contact-actions">
+        <button type="button" class="gen-make" id="contactCopy">Copy Message</button>
+        <button type="button" class="gen-secondary" id="contactDownload">Download Message</button>
+      </div>
+      <div class="contact-status" id="contactStatus" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
 <footer>
-  <b>Fiaz Ahmed</b> — 100% Free Tools: a simple directory of useful tools and templates, made to share with anyone.<br>
-  <b>100% free:</b> every tool listed here can be used free for basic work — no payment needed. Some sites may show optional paid upgrades; you can ignore them. Every tool opens on its official website — sign in there with your free account. The small “Use Here” tools run right on this page.
+  <div class="footer-grid">
+    <div>
+      <h3>Fiaz Ahmed — 100% Free Tools</h3>
+      <p style="margin:0;line-height:1.65">Free online tools, office templates, work generators and practical guides in one place — made to share with anyone. Every tool listed can be used free for basic work; some external sites show optional paid upgrades you can ignore.</p>
+    </div>
+    <div>
+      <h3>Tools</h3>
+      <ul>
+        <li><a href="#mainContent">All Tools</a></li>
+        <li><a href="#generators">Create Work — Generators</a></li>
+        <li><a href="#socialHub">Social Media Hub</a></li>
+        <li><a href="#howBox">How to Use</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Guides</h3>
+      <ul>
+        <li><a href="#guide-invoice">Make a Professional Invoice</a></li>
+        <li><a href="#guide-cv">Write a CV</a></li>
+        <li><a href="#guide-leave">Leave Application</a></li>
+        <li><a href="#guides">All Guides &amp; Articles</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Website</h3>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+        <li><a href="#privacy">Privacy Policy</a></li>
+        <li><a href="#terms">Terms of Use &amp; Disclaimer</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2026 <b>Fiaz Ahmed</b>. All rights reserved. Tool names and trademarks belong to their respective owners; this is an independent directory and is not affiliated with Google, Microsoft, Meta or Canva. Every tool opens on its official website — sign in there with your free account. The small “Use Here” tools run right on this page.
+  </div>
 </footer>
 
   </div><!-- /content-col -->
@@ -2767,6 +3135,49 @@
     chip.addEventListener('click', function(e){
       if(e.isTrusted && main) main.scrollIntoView({behavior:'smooth', block:'start'});
     });
+  });
+})();
+</script>
+<script>
+(function(){
+  // Contact form: compose a message the visitor can copy or download (no data leaves the device)
+  var nameEl=document.getElementById('contactName');
+  var topicEl=document.getElementById('contactTopic');
+  var msgEl=document.getElementById('contactMessage');
+  var statusEl=document.getElementById('contactStatus');
+  if(!nameEl||!topicEl||!msgEl) return;
+  function showStatus(text){ statusEl.textContent=text; statusEl.classList.add('show'); }
+  function compose(){
+    var message=msgEl.value.trim();
+    if(!message){ showStatus('Please write your message first, then tap Copy Message.'); msgEl.focus(); return null; }
+    return 'Message for Fiaz Ahmed — 100% Free Tools\n' +
+      'Topic: '+topicEl.value+'\n' +
+      'Name: '+(nameEl.value.trim()||'(not given)')+'\n\n'+message;
+  }
+  document.getElementById('contactCopy').addEventListener('click',function(){
+    var text=compose(); if(!text) return;
+    function done(){ showStatus('✓ Message copied. Now paste it and send it to us through any channel where you received this website’s link.'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done,function(){ fallback(); });
+    } else fallback();
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=text; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(e){ showStatus('Copy did not work in this browser — tap Download Message instead.'); }
+      document.body.removeChild(ta);
+    }
+  });
+  document.getElementById('contactDownload').addEventListener('click',function(){
+    var text=compose(); if(!text) return;
+    var blob=new Blob([text],{type:'text/plain;charset=utf-8'});
+    var url=URL.createObjectURL(blob);
+    var a=document.createElement('a');
+    a.href=url; a.download='message-for-fiaz-ahmed-tools.txt';
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(function(){ URL.revokeObjectURL(url); },2000);
+    showStatus('✓ Message downloaded as a text file. Send it to us through any channel where you received this website’s link.');
   });
 })();
 </script>
